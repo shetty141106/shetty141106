@@ -3,6 +3,10 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:08111f,45:123b4a,100:5eead4&text=Mokshith%20Shetty&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Java%20%26%20Full-Stack%20Development&descAlignY=60&descSize=17"/>
 
 ### Building useful applications with Java, Spring Boot, React & SQL.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=5EEAD4&center=true&vCenter=true&width=850&lines=Java+%26+Spring+Boot+Developer;Building+Full-Stack+Applications;Exploring+Backend+Engineering;Learning+by+Building+Real+Projects" alt="Animated typing introduction" />
+</p>
+
 
 <p>
   <a href="https://github.com/shetty141106"><img src="https://img.shields.io/badge/GitHub-shetty141106-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
@@ -120,6 +124,28 @@ Bharati Vidyapeeth College of Engineering, Navi Mumbai
 2024 – 2028
 
 ---
+
+
+---
+
+## GitHub analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shetty141106&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shetty141106&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shetty141106&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## Contribution snake
+
+<p align="center">
+  <img src="https://github.com/shetty141106/shetty141106/blob/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
+</p>
 
 ## Connect
 
