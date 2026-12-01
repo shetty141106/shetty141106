@@ -2,8 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/shetty141106/shetty141106/main/assets/profile-banner.svg" width="100%" alt="Mokshith Shetty — Java and Full-Stack Developer"/>
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=5EEAD4&center=true&vCenter=true&width=820&lines=Java+%26+Spring+Boot+Developer;Building+Full-Stack+Applications;Designing+Secure+REST+APIs;Learning+by+Building+Real+Projects" alt="Animated introduction"/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shetty141106/shetty141106/main/assets/typing-roles.svg" width="90%" alt="Animated developer roles"/>
 </p>
 
 <p>
